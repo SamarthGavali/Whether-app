@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background: linear-gradient(135deg, #00b4db, #0083b0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.search-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+.search-box input {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+.search-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+.search-box button {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.search-box button:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: scale(1.05);
+}
+.weather-icon {
+    font-size: 80px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+.temperature {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+.description {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.col i {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.col div {
+    /* added a small fix to align the content in the details columns */
+    text-align: center;
+}
+.col span {
+    font-size: 14px;
+}
+.location {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.location i {
+    margin-right: 8px;
+}
+.date {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+.error-message {
+    color: #ff4757;
+    margin-top: 10px;
+    min-height: 20px; /* added for consistent layout */
+}
+@media (max-width: 400px) {
+    .container {
+        width: 300px;
+        padding: 25px;
+    }
+    .temperature {
+        font-size: 50px;
+    }
+    .weather-icon {
+        font-size: 60px;
+    }
+}
